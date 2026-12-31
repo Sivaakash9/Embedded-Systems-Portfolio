@@ -37,7 +37,7 @@ The following diagram illustrates the overall hardware architecture
 ![PDU Hardware Architecture](Project-Architecture/PDU_HW_Architecture_Block_Diagram.png)
 
 ## Firmware Architecture
-The following diagram illustrates the overall hardware architecture
+The following diagram illustrates the overall Firmware architecture
 ![PDU Firmware Architecture](Project-Architecture/Stm32_Pdu_Firmware_Architecture_#V1.0.png)
 
 ## Technologies & Tools
