@@ -31,6 +31,15 @@ The following sections provide an overview of the design and implementation:
 | Validation Results | Testing observations and hardware validation evidence. |
 | Code Snippets | Selected firmware implementations and driver examples. |
 
+
+## Hardware Architecture
+The following diagram illustrates the overall hardware architecture
+![PDU Hardware Architecture](Project-Architecture/PDU_HW_Architecture_Block_Diagram.png)
+
+## Firmware Architecture
+The following diagram illustrates the overall hardware architecture
+![PDU Firmware Architecture](Project-Architecture/Stm32_Pdu_Firmware_Architecture_#V1.0.png)
+
 ## Technologies & Tools
 
 - **Microcontroller:** STM32F103C8
